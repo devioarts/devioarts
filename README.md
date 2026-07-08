@@ -1,5 +1,5 @@
-## Hi there 👋
-
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/devioarts)
+[![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-ff5e5b?logo=kofi&logoColor=white)](https://ko-fi.com/devioarts)
 <!--
 **devioarts/devioarts** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
